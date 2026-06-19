@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Muhib ur Rahman Bakar</h1>
-<h3 align="center">A passionate developer with 5 years of experience 💥</h3>
+<h3 align="center">A passionate developer with 7 years of experience 💥</h3>
 <p>As a <i>Principal Software Engineer</i> at <a href="https://northbaysolutions.com" target="blank"> Northbay Solutions </a>, I lead the development of complex web applications that meet our clients business needs.</p>
 
 <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" align="right" alt="Coding..."/>
@@ -12,7 +12,7 @@
 
 - 🔭 I’m currently working on [Intelligize](https://www.intelligize.com)
 
-- 👨‍💻 Portfolio [www.muhib.tech](www.muhib.tech)
+- 👨‍💻 Portfolio [www.bakar-dev.github.io](https://bakar-dev.github.io/)
 
 - 📝 My articles on [https://dev.to/bakardev](https://dev.to/bakardev)
 
