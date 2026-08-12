@@ -18,8 +18,6 @@
 
 - 💬 Ask me about **Web development, Reactjs, Nextjs, MERN stack**
 
-- 📫 Reach me **muhib.bakar@gmail.com**
-
 - ⚡ Fun fact **My Github code = 40% Me + 25% StackOverflow + 35% Google** 😉
 
 </br>
