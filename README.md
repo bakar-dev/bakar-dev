@@ -2,52 +2,149 @@
   <img src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" height="300" width="100%" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Muhib ur Rahman Bakar</h1>
-<h3 align="center">A passionate developer with 7 years of experience 💥</h3>
-<p>As a <i>Principal Software Engineer</i> at <a href="https://northbaysolutions.com" target="blank"> Northbay Solutions </a>, I lead the development of complex web applications that meet our clients business needs.</p>
+<div align="center">
 
-<img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" align="right" alt="Coding..."/>
+# Hi, I'm Muhib Bur Rahmaan Bakar 👋
 
-<p align="left"> <a href="https://twitter.com/bakardev" target="blank"><img src="https://img.shields.io/twitter/follow/bakardev?logo=twitter&style=for-the-badge" alt="bakardev" /></a> <a href="https://github.com/bakardev" target="blank"><img src="https://img.shields.io/github/followers/bakar-dev?logo=github&label=follow&style=for-the-badge" alt="bakardev" /></a> </p>
+### 🚀 Senior Full-Stack & AI Engineer
 
-- 🔭 I’m currently working on [Intelligize](https://www.intelligize.com)
+I build production-ready SaaS platforms, enterprise applications, scalable backend systems, and AI-powered products.
 
-- 👨‍💻 Portfolio [www.bakar-dev.github.io](https://bakar-dev.github.io/)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square\&logo=nestjs\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
 
-- 📝 My articles on [https://dev.to/bakardev](https://dev.to/bakardev)
+</div>
 
-- 💬 Ask me about **Web development, Reactjs, Nextjs, MERN stack**
+## 👨‍💻 About Me
 
-- ⚡ Fun fact **My Github code = 40% Me + 25% StackOverflow + 35% Google** 😉
+I'm a software engineer with 7+ years of experience building SaaS products, enterprise web applications, operational platforms, and AI-powered workflows.
 
-</br>
+I work across the complete product lifecycle—from architecture and user interfaces to backend services, databases, integrations, deployment, and production optimization.
 
-## 👨 Connect with me:
+### What I do
 
-<p align="left">
-<a href="https://dev.to/bakardev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="bakardev" height="30" width="40" /></a>
-<a href="https://twitter.com/bakardev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bakardev" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/bakardev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bakardev" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/12152306" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="12152306" height="30" width="40" /></a>
-<a href="https://instagram.com/bakardev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="bakardev" height="30" width="40" /></a>
-</p>
+* 🖥️ Design scalable React and Next.js applications
+* ⚙️ Build secure Node.js, NestJS, and Express.js APIs
+* 🗄️ Model relational and geospatial data with PostgreSQL and PostGIS
+* 🔐 Implement authentication, RBAC, payments, and secure workflows
+* ⚡ Develop background-processing systems with Redis and BullMQ
+* 🤖 Integrate LLMs, OCR, document processing, and automation
+* 🐳 Containerize and deploy production applications
+* 📊 Build enterprise dashboards and data-intensive interfaces
 
-</br>
+## 🛠️ Technical Expertise
 
-## 🛠 Languages & Tools
+**🎨 Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, Redux Toolkit, RTK Query, Zustand, Highcharts
 
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+**⚙️ Backend:** Node.js, NestJS, Express.js, REST APIs, WebSockets, Stripe, JWT, RBAC, BullMQ, event-driven workflows
 
-<br>
+**🗃️ Databases:** PostgreSQL, PostGIS, MongoDB, Redis, Drizzle ORM
 
-## 🔥 Github Stats
+**☁️ Cloud & DevOps:** AWS, Docker, GitHub Actions, CI/CD, Vercel, Linux, Caddy
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakar-dev&theme=radical" alt="bakar-dev" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bakar-dev&theme=dark" alt="bakar-dev" /></p>
+**🤖 AI Systems:** LLM integrations, AI pipelines, OCR, document extraction, structured data processing, AI-assisted search, workflow automation
 
-<br>
-<br>
+**🧪 Quality & Tooling:** Git, Vitest, Playwright, Postman, Biome, pnpm, Turborepo
 
-## 
 
-<p><img src="https://github-readme-stats.vercel.app/api/pin/?username=bakar-dev&repo=postit&theme=radical" alt="bakar-dev" />&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/pin/?username=bakar-dev&repo=crown-clothing&theme=radical" alt="bakar-dev" /></p>
+## 🚀 Selected Work
+
+### 🤖 Vyspero — AI Content and Analytics SaaS
+
+An AI-powered SaaS platform that transforms technology trends into founder-focused social content.
+
+My work includes:
+
+* Trend-ingestion pipelines
+* LLM-based content generation
+* Content-quality scoring
+* Background scheduling
+* Analytics and feedback workflows
+* Full-stack architecture and deployment
+
+**Technology:** Next.js, TypeScript, Node.js, PostgreSQL, Redis, Docker
+
+---
+
+### 🚚 Delivery Delight — Food Delivery Operations Platform
+
+A production platform supporting customer ordering, delivery, catering, payments, and administrative operations.
+
+My work includes:
+
+* Modular backend architecture
+* Geospatial search and delivery-radius filtering
+* Stripe payments, webhooks, and idempotency
+* Real-time order-status updates
+* Role-based administration
+* Background processing and operational workflows
+
+**Technology:** NestJS, TypeScript, PostgreSQL, PostGIS, Redis, BullMQ, Stripe, WebSockets
+
+---
+
+### 📊 Enterprise Manufacturing Analytics
+
+Contributed to an enterprise manufacturing analytics platform used to monitor operational performance and production KPIs.
+
+My work included:
+
+* Interactive dashboards
+* Reusable React components
+* Redux-based application state
+* Highcharts visualizations
+* Complex filtering and drill-down workflows
+* Frontend performance and maintainability improvements
+
+**Technology:** React, TypeScript, Redux, Highcharts
+
+---
+
+### ⚖️ Enterprise Legal Research and Analytics
+
+Contributed to an AI-powered legal research and analytics product for enterprise users.
+
+My work included:
+
+* Search and filtering experiences
+* Data-intensive React interfaces
+* Analytics workflows
+* Reusable frontend architecture
+* Performance optimization for large datasets
+
+**Technology:** React, TypeScript, enterprise APIs
+
+## 🧠 Engineering Principles
+
+```text
+🔍 Understand the problem.
+🏗️ Design the smallest reliable solution.
+🧹 Build for maintainability.
+🧪 Test critical behavior.
+📈 Measure real outcomes.
+♻️ Improve continuously.
+```
+
+## 🎯 Current Focus
+
+* 🏗️ Production SaaS architecture
+* 🤖 AI-powered product engineering
+* ⚙️ Reliable Node.js and NestJS backends
+* ⚛️ Scalable React and Next.js applications
+* 🔄 Workflow and operational automation
+* 🧠 Developer experience and system design
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bakar-dev&show_icons=true&theme=transparent&hide_border=true" alt="Muhib's GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakar-dev&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+
+</div>
