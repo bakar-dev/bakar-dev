@@ -23,7 +23,6 @@ I build SaaS products and AI features end to end, from database schema to the la
 - 7+ years building SaaS products and enterprise web applications.
 - **Principal Software Engineer at NorthBay Solutions**, leading frontend work on Intelligize+ AI (LexisNexis): an AI chatbot with streaming, cited answers, AI-assisted search and virtualized grids over millions of SEC filings.
 - **Founder and sole engineer of [Vyspero](https://vyspero.com)**, an AI support agent for Shopify stores, live in production with its first paying merchant.
-- **Contract full-stack engineer** on a US multi-tenant telehealth platform (NestJS, Next.js, LiveKit, AWS).
 - Based in Lahore, Pakistan. Open to senior, staff and founding engineer roles, remote or on-site.
 
 ## Featured work
