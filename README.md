@@ -6,7 +6,7 @@
 
 I build SaaS products and AI features end to end, from database schema to the last pixel, and I run them in production.
 
-[Portfolio](https://bakar-dev.github.io) · [Resume](https://bakar-dev.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/bakardev) · [Vyspero](https://vyspero.com)
+[Portfolio](https://bakar-dev.github.io) · [Resume](https://bakar-dev.github.io/resume.pdf?v=2026-12-16) · [LinkedIn](https://www.linkedin.com/in/bakardev) · [Vyspero](https://vyspero.com)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
