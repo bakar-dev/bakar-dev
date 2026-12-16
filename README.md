@@ -1,145 +1,73 @@
-<div id="header" align="center">
-  <img src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" height="300" width="100%" />
-</div>
-
 <div align="center">
 
 # Hi, I'm Muhib Bur Rahmaan Bakar 👋
 
-### 🚀 Senior Full-Stack & AI Engineer
+### Senior Full-Stack Engineer · AI Product Engineer
 
-I build production-ready SaaS platforms, enterprise applications, scalable backend systems, and AI-powered products.
+I build SaaS products and AI features end to end, from database schema to the last pixel, and I run them in production.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square\&logo=nestjs\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+[Portfolio](https://bakar-dev.github.io) · [Resume](https://bakar-dev.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/bakardev) · [Vyspero](https://vyspero.com)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
-## 👨‍💻 About Me
+## About me
 
-I'm a software engineer with 7+ years of experience building SaaS products, enterprise web applications, operational platforms, and AI-powered workflows.
+- 7+ years building SaaS products and enterprise web applications.
+- **Principal Software Engineer at NorthBay Solutions**, leading frontend work on Intelligize+ AI (LexisNexis): an AI chatbot with streaming, cited answers, AI-assisted search and virtualized grids over millions of SEC filings.
+- **Founder and sole engineer of [Vyspero](https://vyspero.com)**, an AI support agent for Shopify stores, live in production with its first paying merchant.
+- **Contract full-stack engineer** on a US multi-tenant telehealth platform (NestJS, Next.js, LiveKit, AWS).
+- Based in Lahore, Pakistan. Open to senior, staff and founding engineer roles, remote or on-site.
 
-I work across the complete product lifecycle—from architecture and user interfaces to backend services, databases, integrations, deployment, and production optimization.
+## Featured work
 
-### What I do
+### 🤖 Vyspero: AI customer support for Shopify stores
 
-* 🖥️ Design scalable React and Next.js applications
-* ⚙️ Build secure Node.js, NestJS, and Express.js APIs
-* 🗄️ Model relational and geospatial data with PostgreSQL and PostGIS
-* 🔐 Implement authentication, RBAC, payments, and secure workflows
-* ⚡ Develop background-processing systems with Redis and BullMQ
-* 🤖 Integrate LLMs, OCR, document processing, and automation
-* 🐳 Containerize and deploy production applications
-* 📊 Build enterprise dashboards and data-intensive interfaces
+A store adds one script tag and gets an agent that answers shoppers from that store's own products, policies and FAQs, and hands off to a person instead of guessing.
 
-## 🛠️ Technical Expertise
+- Crawler that builds each store's knowledge base in **PostgreSQL + pgvector** and refreshes it every 6 hours
+- Retrieval-first **agent loop with tool calling**, streamed over **Server-Sent Events**, with a fallback chain across OpenAI, Gemini and Groq
+- Guardrails enforced in code: store-scoped queries, links checked against the store's data before the customer sees them
+- Dependency-free **embeddable widget** in Shadow DOM, 14 kB gzipped, with product cards and Shopify "Buy now" links
+- Verified **Shopify order lookup**, live human takeover, and **WhatsApp** confirmation of cash-on-delivery orders
+- NestJS, Prisma, React, Docker Compose and Caddy on Hetzner · 435 automated tests
 
-**🎨 Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, Redux Toolkit, RTK Query, Zustand, Highcharts
+*Source is private (production system with customer data). Happy to walk through the code in an interview.*
 
-**⚙️ Backend:** Node.js, NestJS, Express.js, REST APIs, WebSockets, Stripe, JWT, RBAC, BullMQ, event-driven workflows
+### 🩺 Telehealth platform (contract, client under NDA)
 
-**🗃️ Databases:** PostgreSQL, PostGIS, MongoDB, Redis, Drizzle ORM
+Multi-tenant, HIPAA-focused telehealth SaaS for a US healthcare company, built with NestJS, Next.js 15, PostgreSQL, Redis and Elasticsearch. I work on video visits (LiveKit waiting rooms, reconnects, server-verified host controls, a per-provider Zoom option), migration of legacy schedules and messages, e-signature forms, and CI/CD and secrets hardening on AWS.
 
-**☁️ Cloud & DevOps:** AWS, Docker, GitHub Actions, CI/CD, Vercel, Linux, Caddy
+### ⚖️ Intelligize+ AI (LexisNexis)
 
-**🤖 AI Systems:** LLM integrations, AI pipelines, OCR, document extraction, structured data processing, AI-assisted search, workflow automation
+AI legal and SEC-filings research used by most Am Law 100 firms and all Big Four accounting firms. I lead the frontend: chatbot UI, AI search and smart filters, virtualized data grids.
 
-**🧪 Quality & Tooling:** Git, Vitest, Playwright, Postman, Biome, pnpm, Turborepo
+### 🚚 Delivery Delight
 
+Food-truck ordering and delivery: NestJS backend with PostGIS delivery-radius search, Stripe payments with idempotent webhooks, BullMQ scheduled orders and real-time order tracking over WebSockets.
 
-## 🚀 Selected Work
+## Tech I use
 
-### 🤖 Vyspero — AI Content and Analytics SaaS
+**Frontend:** React, Next.js, TypeScript, Redux Toolkit, RTK Query, Tailwind CSS, Vite, Highcharts
 
-An AI-powered SaaS platform that transforms technology trends into founder-focused social content.
+**Backend:** Node.js, NestJS, Express, Prisma, Drizzle, REST, SSE, WebSockets, BullMQ
 
-My work includes:
+**Data:** PostgreSQL, pgvector, PostGIS, Redis, MongoDB
 
-* Trend-ingestion pipelines
-* LLM-based content generation
-* Content-quality scoring
-* Background scheduling
-* Analytics and feedback workflows
-* Full-stack architecture and deployment
+**AI:** RAG, embeddings and vector search, LLM tool calling, streaming, multi-provider fallback, OCR
 
-**Technology:** Next.js, TypeScript, Node.js, PostgreSQL, Redis, Docker
+**Integrations:** Shopify Admin API, WhatsApp Cloud API, Stripe, SMTP/IMAP
 
----
+**DevOps and testing:** Docker, Caddy, Linux (Hetzner), AWS, GitHub Actions, Vercel, Vitest, Jest, Playwright
 
-### 🚚 Delivery Delight — Food Delivery Operations Platform
-
-A production platform supporting customer ordering, delivery, catering, payments, and administrative operations.
-
-My work includes:
-
-* Modular backend architecture
-* Geospatial search and delivery-radius filtering
-* Stripe payments, webhooks, and idempotency
-* Real-time order-status updates
-* Role-based administration
-* Background processing and operational workflows
-
-**Technology:** NestJS, TypeScript, PostgreSQL, PostGIS, Redis, BullMQ, Stripe, WebSockets
-
----
-
-### 📊 Enterprise Manufacturing Analytics
-
-Contributed to an enterprise manufacturing analytics platform used to monitor operational performance and production KPIs.
-
-My work included:
-
-* Interactive dashboards
-* Reusable React components
-* Redux-based application state
-* Highcharts visualizations
-* Complex filtering and drill-down workflows
-* Frontend performance and maintainability improvements
-
-**Technology:** React, TypeScript, Redux, Highcharts
-
----
-
-### ⚖️ Enterprise Legal Research and Analytics
-
-Contributed to an AI-powered legal research and analytics product for enterprise users.
-
-My work included:
-
-* Search and filtering experiences
-* Data-intensive React interfaces
-* Analytics workflows
-* Reusable frontend architecture
-* Performance optimization for large datasets
-
-**Technology:** React, TypeScript, enterprise APIs
-
-## 🧠 Engineering Principles
-
-```text
-🔍 Understand the problem.
-🏗️ Design the smallest reliable solution.
-🧹 Build for maintainability.
-🧪 Test critical behavior.
-📈 Measure real outcomes.
-♻️ Improve continuously.
-```
-
-## 🎯 Current Focus
-
-* 🏗️ Production SaaS architecture
-* 🤖 AI-powered product engineering
-* ⚙️ Reliable Node.js and NestJS backends
-* ⚛️ Scalable React and Next.js applications
-* 🔄 Workflow and operational automation
-* 🧠 Developer experience and system design
-
-## 📈 GitHub Activity
+## GitHub activity
 
 <div align="center">
 
